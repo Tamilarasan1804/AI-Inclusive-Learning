@@ -1,0 +1,9 @@
+text,label
+"go to home",NAVIGATE_HOME
+"open home page",NAVIGATE_HOME
+"apply filters",APPLY_FILTERS
+"filter results",APPLY_FILTERS
+"logout",LOGOUT
+"sign out",LOGOUT
+"open profile",OPEN_PROFILE
+"show my details",OPEN_PROFILE
